@@ -22,8 +22,9 @@
   a{color:var(--or)}
   .wrap{max-width:880px;margin:0 auto;padding:0 22px}
   section{padding:84px 0;position:relative;background:rgba(31,43,56,.75)}
-  .fond-village{position:fixed;inset:0;z-index:-1;background:#1b2531 url("fond-village.jpg") center 5%/cover no-repeat}
+  .fond-village{position:fixed;top:0;left:0;width:100%;height:100vh;height:100lvh;z-index:-1;transform:translateZ(0);background:#1b2531 url("fond-village.jpg") center 5%/cover no-repeat}
   .fond-village::after{content:"";position:absolute;inset:0;background:rgba(27,37,49,.25)}
+  @media(max-width:719px){.fond-village{background-position:64% center}}
   .kicker{display:inline-block;font-size:.76rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--or);margin-bottom:14px}
   .todo{background:#353226;color:#d2bc8b;border:1px dashed #8d7b55;padding:1px 6px;border-radius:4px;font-size:.9em;font-weight:500}
   .petit{font-size:.85rem;color:var(--doux)}
